@@ -47,7 +47,7 @@ documentacion_es:
   - Certificado de empadronamiento
   - Justificante de ingresos (declaración de la renta o equivalente)
 historico: []
-fetcher_last_ok: 2026-12-16T01:48:43.506Z
+fetcher_last_ok: 2026-12-16T16:35:37.799Z
 archivada: true
 ---
 

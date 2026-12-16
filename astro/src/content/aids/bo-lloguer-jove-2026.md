@@ -51,7 +51,7 @@ documentacion_es:
   - Declaración de la renta (o certificado de imputaciones)
   - Certificado bancario de titularidad de la cuenta
 historico: []
-fetcher_last_ok: 2026-12-16T01:48:43.112Z
+fetcher_last_ok: 2026-12-16T16:35:37.271Z
 archivada: true
 ---
 

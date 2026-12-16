@@ -47,7 +47,7 @@ documentacion_es:
   - Certificado de empadronamiento
   - Pensión o justificante de ingresos
 historico: []
-fetcher_last_ok: 2026-12-16T01:48:43.636Z
+fetcher_last_ok: 2026-12-16T16:35:37.967Z
 archivada: true
 ---
 

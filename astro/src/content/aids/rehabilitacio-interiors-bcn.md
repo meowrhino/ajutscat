@@ -48,7 +48,7 @@ documentacion_es:
   - Fotografías del estado previo
   - Compromiso de incorporación a la Bolsa
 historico: []
-fetcher_last_ok: 2026-12-16T01:48:43.376Z
+fetcher_last_ok: 2026-12-16T16:35:37.619Z
 ---
 
 # Rehabilitar interior · Borsa BCN
