@@ -50,6 +50,7 @@ documentacion_es:
   - Certificado de empadronamiento
   - Justificante de ingresos de la unidad de convivencia
 historico: []
+archivada: true
 ---
 
 # Lloguer · vulnerabilitat (BCN)
