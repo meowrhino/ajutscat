@@ -15,7 +15,7 @@ edad_max: 120
 ingresos_max: null
 ambito: catalunya
 zonas_especificas: []
-estado: abierta
+estado: cerrada
 fecha_apertura: 2026-01-01
 fecha_cierre: 2026-12-31
 duracion_ventana_dias: 365

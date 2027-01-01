@@ -15,7 +15,7 @@ ingresos_max: null
 ambito: barcelona
 zonas_especificas:
   - Barcelona ciutat
-estado: abierta
+estado: cerrada
 fecha_apertura: 2024-06-01
 fecha_cierre: 2026-12-31
 duracion_ventana_dias: 999
